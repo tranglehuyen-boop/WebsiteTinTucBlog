@@ -23,3 +23,17 @@ Website tin tức và blog có trang quản trị
 - `tranglehuyen-boop`: *(nhóm điền phần việc)*
 - `Huonggiang-dev`: *(nhóm điền phần việc)*
 - `thuyanguyen0507-png`: *(nhóm điền phần việc)*
+#### Form 1 - Trang chủ
+<img width="1900" height="979" alt="1" src="https://github.com/user-attachments/assets/9ad1f72e-e572-4e25-8f86-382966abcfd4" />
+<img width="1894" height="939" alt="2" src="https://github.com/user-attachments/assets/47572ca3-4f6b-4a6b-9659-136003f45d19" />
+#### Form 2 - Trang bài viết
+<img width="1848" height="934" alt="2" src="https://github.com/user-attachments/assets/ebac0729-b686-4ae2-b23a-6e656adc9645" />
+<img width="1837" height="943" alt="1" src="https://github.com/user-attachments/assets/1cc308b0-8d6e-43b0-87ee-ec8de05654b2" />
+#### Form 3 - Quản trị nội dung
+<img width="1877" height="541" alt="1" src="https://github.com/user-attachments/assets/3a6c6e4f-8d03-411e-935c-6c7e4f7eb0b3" />
+<img width="1536" height="592" alt="2" src="https://github.com/user-attachments/assets/8562581a-9db2-4c72-a583-8a9ffc630c04" />
+<img width="1893" height="838" alt="3" src="https://github.com/user-attachments/assets/76336535-c557-404d-bf73-140122d556c4" />
+#### Form 4 - Quản trị hệ thống
+<img width="1917" height="1130" alt="1" src="https://github.com/user-attachments/assets/0a01160e-163e-4ec2-9df7-332903555134" />
+<img width="1917" height="1132" alt="2" src="https://github.com/user-attachments/assets/7ba88e70-6ba8-49a7-ac45-5e406248ff91" />
+<img width="1912" height="1127" alt="3" src="https://github.com/user-attachments/assets/e587a0f0-cbb5-4896-acce-4740bc69bbf4" />
