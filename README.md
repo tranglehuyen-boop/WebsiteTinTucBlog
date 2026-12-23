@@ -44,7 +44,7 @@ Website tin tức và blog có trang quản trị
 - `phunghagiang9999-commits`: Tích hợp form liên hệ an toàn (`secure_contact.php`), `form3-quan-tri.html`, cập nhật `README.md`.
 - `tranglehuyen-boop`: Xây dựng giao diện Trang chủ (`index.php`), cập nhật thanh menu liên kết (`includes/header.php`), và hoàn thiện form liên hệ an toàn (`contact.php`, `includes/validation.php`: kiểm tra server-side, giữ dữ liệu khi lỗi, chống XSS).
 - `Huonggiang-dev`: *(nhóm điền phần việc)*
-- `thuyanguyen0507-png`: *(nhóm điền phần việc)*
+- `thuyanguyen0507-png`: Xây dựng Dashboard, tạo phần đăng nhập admin
 #### Form 1 - Trang chủ
 <img width="1900" height="979" alt="1" src="https://github.com/user-attachments/assets/9ad1f72e-e572-4e25-8f86-382966abcfd4" />
 <img width="1894" height="939" alt="2" src="https://github.com/user-attachments/assets/47572ca3-4f6b-4a6b-9659-136003f45d19" />
