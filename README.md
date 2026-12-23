@@ -42,7 +42,7 @@ Website tin tức và blog có trang quản trị
 
 ### 3. Phân công thành viên
 - `phunghagiang9999-commits`: Tích hợp form liên hệ an toàn (`secure_contact.php`), `form3-quan-tri.html`, cập nhật `README.md`.
-- `tranglehuyen-boop`: *(nhóm điền phần việc)*
+- `tranglehuyen-boop`: Xây dựng giao diện Trang chủ (`index.php`), cập nhật thanh menu liên kết (`includes/header.php`), và hoàn thiện form liên hệ an toàn (`contact.php`, `includes/validation.php`: kiểm tra server-side, giữ dữ liệu khi lỗi, chống XSS).
 - `Huonggiang-dev`: *(nhóm điền phần việc)*
 - `thuyanguyen0507-png`: *(nhóm điền phần việc)*
 #### Form 1 - Trang chủ
