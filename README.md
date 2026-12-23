@@ -23,3 +23,22 @@ Website tin tức và blog có trang quản trị
 - `tranglehuyen-boop`: *(nhóm điền phần việc)*
 - `Huonggiang-dev`: *(nhóm điền phần việc)*
 - `thuyanguyen0507-png`: *(nhóm điền phần việc)*
+### Wireframe / Ảnh chụp giao diện các form
+
+#### Form 1 - Trang chủ (`form1trangchu`)
+![Form 1 - Ảnh 1](./wireframe/form1trangchu/1.jpg)
+![Form 1 - Ảnh 2](./wireframe/form1trangchu/2.jpg)
+
+#### Form 2 - Trang bài viết (`form2trangbaiviet`)
+![Form 2 - Ảnh 1](./wireframe/form2trangbaiviet/1.jpg)
+![Form 2 - Ảnh 2](./wireframe/form2trangbaiviet/2.jpg)
+
+#### Form 3 - Quản trị nội dung (`form3quantrinoidung`)
+![Form 3 - Ảnh 1](./wireframe/form3quantrinoidung/1.jpg)
+![Form 3 - Ảnh 2](./wireframe/form3quantrinoidung/2.jpg)
+![Form 3 - Ảnh 3](./wireframe/form3quantrinoidung/3.jpg)
+
+#### Form 4 - Quản trị hệ thống (`form4quantrihethong`)
+![Form 4 - Ảnh 1](./wireframe/form4quantrihethong/1.jpg)
+![Form 4 - Ảnh 2](./wireframe/form4quantrihethong/2.jpg)
+![Form 4 - Ảnh 3](./wireframe/form4quantrihethong/3.jpg)
