@@ -41,7 +41,7 @@ Website tin tức và blog có trang quản trị
 - `/quản trị viên/logout.php`: Đăng xuất quản trị
 
 ### 3. Phân công thành viên
-- `phunghagiang9999-commits`: Tích hợp form liên hệ an toàn (`secure_contact.php`), `form3-quan-tri.html`, cập nhật `README.md`.
+- `phunghagiang9999-commits`: Tích hợp form liên hệ an toàn (`secure_contact.php`), xây dựng giao diện Quản Trị Nội Dung `form3-quan-tri.html`, cập nhật `README.md`.
 - `tranglehuyen-boop`: Xây dựng giao diện Trang chủ (`index.php`), cập nhật thanh menu liên kết (`includes/header.php`), và hoàn thiện form liên hệ an toàn (`contact.php`, `includes/validation.php`: kiểm tra server-side, giữ dữ liệu khi lỗi, chống XSS).
 - `Huonggiang-dev`: Xây dựng giao diện Trang bài viết (tim-kiem.php, chi-tiet-bai-viet.php), thiết kế chức năng tìm kiếm bài viết theo từ khóa, lọc theo danh mục và hiển thị nội dung chi tiết bài viết.
 - `thuyanguyen0507-png`: Xây dựng Dashboard, tạo phần đăng nhập admin
